@@ -1,3 +1,9 @@
-<h1>Current value of the counter {{counter()}}</h1>
+<div class="counter-wrapper">
+  <h1>Current value of the counter {{ counter() }}</h1>
 
-<button (click)="increment()">Increment</button>
+  <h2>10x counter: {{ derivedCounter() }}</h2>
+
+  <button (click)="increment()">Increment</button>
+
+  <router-outlet />
+</div>
