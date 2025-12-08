@@ -1,9 +1,15 @@
 <div class="counter-wrapper">
-  <h1>Current value of the counter {{ counter() }}</h1>
+  <h1>Primitive</h1>
+  <h2>Current value of the counter {{ counter() }}</h2>
 
-  <h2>10x counter: {{ derivedCounter() }}</h2>
+  <h3>10x counter: {{ derivedCounter() }}</h3>
 
-  <button (click)="increment()">Increment</button>
+  <div class="btn-group">
+    <button (click)="increment()">Increment</button>
 
+    <button (click)="multiplier = 10">Set multiplier to 10</button>
+  </div>
+
+  <app-object-array />
   <router-outlet />
 </div>

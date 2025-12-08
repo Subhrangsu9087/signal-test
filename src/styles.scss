@@ -1,1 +1,42 @@
 /* You can add global styles to this file, and also import other style files */
+.counter-wrapper {
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+h1 {
+  font-size: 28px;
+  color: #00eaff;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+h2 {
+  font-size: 22px;
+  color: #ffbb00;
+}
+
+h3{
+  font-size: 18px;
+  color: #ffc04b;
+}
+
+.btn-group {
+    display: flex;
+    gap: 1rem;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border: none;
+  background: #4b4bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #3030d9;
+}

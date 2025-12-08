@@ -37,5 +37,10 @@
       "!{projectRoot}/**/*.spec.[jt]s"
     ]
   },
-  "nxCloudId": "693527553d00e0658aa7b940"
+  "nxCloudId": "693527553d00e0658aa7b940",
+  "generators": {
+    "@nx/angular:component": {
+      "style": "css"
+    }
+  }
 }
